@@ -13,6 +13,8 @@ You need your own copy of the game. The mod was tested with the
 **Windows Steam version** in single player. Co-op and multiplayer have **not been run or tested**;
 their operation is not guaranteed. Other game editions are also unverified.
 
+If you enjoy this mod, you can **[support its development on Boosty](https://boosty.to/andreystashev)**.
+
 ## Features
 
 - First-person VR view with head tracking and controller-driven hands and weapons.
