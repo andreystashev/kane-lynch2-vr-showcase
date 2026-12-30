@@ -1,0 +1,41 @@
+{
+  "cpp": [
+    "src/kane_lynch2_vr.cpp",
+    "src/d3d9_capture.cpp",
+    "src/vr_bridge.cpp",
+    "src/hands_renderer.cpp",
+    "src/native_camera_kl2.cpp",
+    "src/weapon_hands/native_hands_kl2.cpp",
+    "src/weapon_hands/native_weapon_kl2.cpp",
+    "src/native_throwable_kl2.cpp",
+    "src/native_projectile_kl2_trace.cpp",
+    "src/native_reload_kl2.cpp",
+    "src/native_locomotion_kl2.cpp",
+    "src/weapon_hands/native_dual_kl2.cpp",
+    "src/native_menu_controls_kl2.cpp",
+    "src/native_body_kl2.cpp",
+    "src/native_hud_kl2.cpp",
+    "src/native_postprocess_kl2.cpp",
+    "src/native_character_lod_kl2.cpp",
+    "src/native_aim_kl2.cpp"
+  ],
+  "cFlags": {
+    "src/render_read_kl2.c": ["--target=i686-pc-windows-msvc","-fms-extensions","-fasync-exceptions","-fno-builtin-memcpy"]
+  },
+  "c": [
+    "src/render_read_kl2.c",
+    "vendor/minhook/src/buffer.c",
+    "src/minhook/hook.c",
+    "vendor/minhook/src/trampoline.c",
+    "vendor/minhook/src/hde/hde32.c"
+  ],
+  "libraries": [
+    "d3d9",
+    "user32",
+    "bcrypt",
+    "psapi",
+    "gdi32",
+    "advapi32",
+    "dsound"
+  ]
+}

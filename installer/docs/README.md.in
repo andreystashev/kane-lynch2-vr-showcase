@@ -1,0 +1,20 @@
+# Kane & Lynch 2 VR {version}
+
+An unofficial VR mod for **Kane & Lynch 2: Dog Days** by
+[andreystashev](https://github.com/andreystashev). You need your own copy of the game.
+
+## Start playing
+
+1. Connect your headset and open **Kane & Lynch 2 VR Settings**.
+2. Check the location of the game, select your headset connection and choose **Save & play**.
+3. Press and hold the right stick button for 0.65 seconds to recenter. Reach behind a shoulder and hold Grip to draw a weapon. Use Y to interact and hold Y to check ammunition.
+
+Use **Options > VR Settings** in the game to change aiming aids or physical reloads.
+The desktop app manages the connection, renderer and optional diagnostic logs.
+Open **Kane & Lynch 2 VR Recorder** to record gameplay. Press Ctrl+F10 to start
+and Ctrl+F11 to save. See [Recording](RECORDING.md) for the optional dependencies.
+
+[Installation](INSTALLATION.md) | [Controls](CONTROLS.md) | [Known issues](KNOWN-ISSUES.md) | [Third-party notices](THIRD-PARTY-NOTICES.md)
+
+The project code is available under the [MIT license](LICENSE).
+[Source code and releases](https://github.com/andreystashev/kane-lynch2-vr)

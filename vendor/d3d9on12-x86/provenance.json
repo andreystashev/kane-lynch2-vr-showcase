@@ -1,0 +1,27 @@
+{
+  "implementation": "Windows system D3D9On12; owned x86 selector with process-local upload/readback cache policy",
+  "source": [
+    "src/renderers/on12_selector.cpp",
+    "src/renderers/on12_selector.def",
+    "src/renderers/on12_memory_policy.hpp"
+  ],
+  "sourceSha256": {
+    "src/renderers/on12_selector.cpp": "7c291567a4d96ce76772c5c97501ec199e233ddefbe89637bd442e1619427ab0",
+    "src/renderers/on12_selector.def": "24cdbfb7a7b8929a16e8f0f371d06664ad7f2aa3d82e16176bbd52f0a01ec4c6",
+    "src/renderers/on12_memory_policy.hpp": "df1da1279707529e12304dc6c3921d9584be0841532564a6a2bc80da89bb4b25"
+  },
+  "build": "powershell -NoProfile -ExecutionPolicy Bypass -File build-on12-renderer.ps1",
+  "compiler": "LLVM-MinGW 20261006 i686; -O2 -static; --no-insert-timestamp",
+  "dllSha256": "6cf2c4e7c2f6b2ad7d7fb485fd18abb64d0e03b7d3266a76184284cadc963509",
+  "policy": {
+    "uploadBytes": 8388608,
+    "trimFences": 5,
+    "scope": "process only; guarded 28-byte SetAppCompatData ABI; no global registry",
+    "enabledByDefault": true,
+    "stockComparisonSwitch": "-StockMemoryPolicy",
+    "acceptance": "0623 isolated upload workload only; game graphics Reset/loading crash remains unaccepted"
+  },
+  "interfaceSource": "https://github.com/microsoft/D3D9On12/blob/9543ac633c8c73b31f6a630869bc769b89dbdebc/interface/d3d9on12ddi.h",
+  "experimental": true,
+  "diagnosticLogging": "Off by default; opt-in process environment KL2_VR_RENDERER_LOG=1"
+}
